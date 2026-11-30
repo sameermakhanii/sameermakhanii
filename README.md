@@ -1,16 +1,13 @@
-<p align="center">
-  <img
-    src="[https://user-images.githubusercontent.com/74038190/240906093-9be4d344-6782-461a-b5a6-32a07bf7b34e.gif]"
-    width="400"
-    alt="Coding animation"
-  />
-</p>
 # 👋 Hi, I'm Sameer Makhani
 
 <h3 align="center">AI Solutions Developer | AI Engineer | Building Intelligent Systems</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sameermakhanii&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="400" alt="Animated Coding GIF" />
 </p>
 
 <p align="center">
@@ -119,5 +116,5 @@ Explore all my projects → [GitHub Repositories](https://github.com/sameermakha
 ---
 
 <p align="center">
-  <i>"Building, breaking, learning, and building better. One commit at a time."</i>
+  <i>"Future belongs to either code or content and I am good at both"</i>
 </p>
