@@ -12,6 +12,8 @@
   </a>
 </p>
 
+---
+
 ### 🚀 About Me
 
 I'm an aspiring AI Engineer passionate about building intelligent solutions that solve real-world problems.
@@ -24,25 +26,29 @@ I'm an aspiring AI Engineer passionate about building intelligent solutions that
 - 💻 Explore my work: [GitHub Repositories](https://github.com/sameermakhanii?tab=repositories)
 - 📫 Reach me at **sam.makhani33@gmail.com**
 
+---
+
 ### 🛠️ Tech Stack & Tools
 
 **AI & Machine Learning**
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" />
 </p>
 
 **Backend & Development**
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,sqlite,firebase,nodejs,git,github,postman" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,sqlite,firebase,nodejs,git,github,postman" />
 </p>
 
 **Frontend & Other Tools**
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,tailwind,arduino,photoshop,illustrator" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,tailwind,arduino,photoshop,illustrator" />
 </p>
+
+---
 
 ### 🚧 Featured Projects
 
@@ -53,14 +59,18 @@ A few areas I'm actively exploring and building in:
 - **Machine Learning:** Predictive models, data analysis and practical ML applications.
 - **Generative AI:** LLM-powered applications, conversational AI and intelligent automation.
 
-Explore all my projects → [github.com/sameermakhanii](https://github.com/sameermakhanii?tab=repositories)
+Explore all my projects → [GitHub Repositories](https://github.com/sameermakhanii?tab=repositories)
+
+---
 
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sameermakhanii&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameermakhanii&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sameermakhanii&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameermakhanii&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
+
+---
 
 ### 🔥 Contribution Streak
 
@@ -68,20 +78,34 @@ Explore all my projects → [github.com/sameermakhanii](https://github.com/samee
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sameermakhanii&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
+---
+
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sameermakhanii&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" />
+  <a href="https://github.com/sameermakhanii">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=sameermakhanii&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  </a>
 </p>
+
+---
+
+### 🗓️ Contribution History
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/70a5fd/sameermakhanii" width="100%" alt="GitHub Contribution Calendar" />
+</p>
+
+---
 
 ### 🤝 Connect With Me
 
 <p align="left">
   <a href="https://instagram.com/sameermakhanii" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" width="40" />
+    <img src="https://skillicons.dev/icons?i=instagram" width="40" alt="Instagram" />
   </a>
   <a href="https://github.com/sameermakhanii" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" width="40" />
+    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub" />
   </a>
 </p>
 
